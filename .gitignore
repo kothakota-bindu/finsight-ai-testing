@@ -1,0 +1,26 @@
+# Python env
+.venv/
+venv/
+.deepeval/
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data & outputs
+data/
+datasets/
+reports/
+*.jsonl
+*.csv
+*.log
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/

@@ -1,0 +1,13 @@
+deepeval
+groq
+python-dotenv
+pytest
+garak
+ragas
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+sentence-transformers
+datasets
+guardrails-ai
