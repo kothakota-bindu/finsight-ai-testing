@@ -11,3 +11,4 @@ langchain-huggingface
 sentence-transformers
 datasets
 guardrails-ai
+openai==0.28.1
